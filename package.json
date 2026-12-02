@@ -1,5 +1,5 @@
 {
-  "name": "dsh-rollback-inplace",
+  "name": "@starnighter/dsh-rollback",
   "version": "1.0.0",
   "description": "In-place per-turn conversation and workspace rollback for DeepSeek Harness: restore changed files, rewind the model context, and continue in the same session.",
   "private": false,

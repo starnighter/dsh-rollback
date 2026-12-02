@@ -5,7 +5,7 @@
  * imports only React.
  */
 window.__ModuleLoader__.load({
-  id: 'dsh-rollback-inplace',
+  id: '@starnighter/dsh-rollback',
   factory(require) {
     const React = require('react')
     const h = React.createElement
