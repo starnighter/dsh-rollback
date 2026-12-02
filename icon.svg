@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Conversation rollback">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#101828"/>
+  <path d="M26 20 15 31l11 11" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16.5 31H36a12 12 0 0 1 0 24h-7" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="44.5" cy="20" r="3.5" fill="#4FD1C5"/>
+</svg>

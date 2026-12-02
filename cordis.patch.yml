@@ -1,0 +1,7 @@
+- insert:
+    - id: dsh-rollback
+      name: 'dsh-rollback-inplace'
+      config:
+        retentionDays: 30
+        maxFileBytes: 2097152
+        maxFilesInPlan: 200

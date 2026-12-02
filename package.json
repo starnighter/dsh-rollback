@@ -1,0 +1,60 @@
+{
+  "name": "dsh-rollback-inplace",
+  "version": "1.0.0",
+  "description": "In-place per-turn conversation and workspace rollback for DeepSeek Harness: restore changed files, rewind the model context, and continue in the same session.",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "host",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-chat",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/starnighter/dsh-rollback.git"
+  },
+  "homepage": "https://github.com/starnighter/dsh-rollback#readme",
+  "bugs": {
+    "url": "https://github.com/starnighter/dsh-rollback/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "dsh",
+    "rollback",
+    "rewind",
+    "checkpoint",
+    "plugin"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0-0",
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

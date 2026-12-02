@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Conversation rollback",
+    "description": "Roll one completed conversation turn back in place: restore the files changed by that turn and every later turn, rewind the model context, and continue in the same session. If the first turn is rolled back, the conversation is archived."
+  }
+}
