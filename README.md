@@ -20,16 +20,16 @@
 
 ## 安装
 
-桌面端：
-
-```sh
-dsh plugin --profile desktop add dsh-rollback-inplace
-```
-
-或直接从 GitHub 安装：
+从 GitHub 安装：
 
 ```sh
 dsh plugin --profile desktop add git+https://github.com/starnighter/dsh-rollback.git
+```
+
+npm 包名为 `dsh-rollback-inplace`，发布到 npm 后也可直接安装：
+
+```sh
+dsh plugin --profile desktop add dsh-rollback-inplace
 ```
 
 Web 端把 `--profile desktop` 换成 `--profile web`。安装后重启对应客户端。
